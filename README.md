@@ -135,16 +135,6 @@ Ficha técnica detallada:
 
 ---
 
-## Capturas de pantalla
-
-> Añade aquí las capturas cuando estén disponibles:
-
-| Home | Detail | Favorites | Search |
-|------|--------|-----------|--------|
-| ![Home](ruta_img_1) | ![Detail](ruta_img_2) | ![Favorites](ruta_img_3) | ![Search](ruta_img_4) |
-
----
-
 ## Requisitos
 
 - iOS 17+
