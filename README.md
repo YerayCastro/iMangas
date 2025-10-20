@@ -1,0 +1,2 @@
+# iMangas
+Aplicación nativa desarrollada al más puro estilo Apple, creada con Swift, SwiftUI y SwiftData para gestionar una colección completa de mangas. Implementa concurrencia moderna con async/await para realizar peticiones a la API de mangas y utiliza el nuevo WebKit para navegación web integrada. Su diseño modular y eficiente prioriza rendimiento, claridad funcional y experiencia de usuario premium.
