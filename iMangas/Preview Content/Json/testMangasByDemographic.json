@@ -1,0 +1,575 @@
+{
+    "items": [
+        {
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/3/258224l.jpg\"",
+            "titleEnglish": "Monster",
+            "background": "Monster won the Grand Prize at the 3rd annual Tezuka Osamu Cultural Prize in 1999, as well as the 46th Shogakukan Manga Award in the General category in 2000. The series was published in English by VIZ Media under the VIZ Signature imprint from February 21, 2006 to December 16, 2008, and again in 2-in-1 omnibuses (subtitled The Perfect Edition) from July 15, 2014 to July 19, 2016. The manga was also published in Brazilian Portuguese by Panini Comics/Planet Manga from June 2012 to April 2015, in Polish by Hanami from March 2014 to February 2017, in Spain by Planeta Cómic from June 16, 2009 to September 21, 2010, and in Argentina by LARP Editores.",
+            "url": "\"https://myanimelist.net/manga/1/Monster\"",
+            "themes": [
+                {
+                    "id": "840867E7-6C60-49CE-8C47-A99AA71A2113",
+                    "theme": "Adult Cast"
+                },
+                {
+                    "id": "4394C99F-615B-494A-929E-356A342A95B8",
+                    "theme": "Psychological"
+                }
+            ],
+            "authors": [
+                {
+                    "role": "Story & Art",
+                    "lastName": "Urasawa",
+                    "id": "54BE174C-2FE9-42C8-A842-85D291A6AEDD",
+                    "firstName": "Naoki"
+                }
+            ],
+            "sypnosis": "Kenzou Tenma, a renowned Japanese neurosurgeon working in post-war Germany, faces a difficult choice: to operate on Johan Liebert, an orphan boy on the verge of death, or on the mayor of Düsseldorf. In the end, Tenma decides to gamble his reputation by saving Johan, effectively leaving the mayor for dead.\n\nAs a consequence of his actions, hospital director Heinemann strips Tenma of his position, and Heinemann's daughter Eva breaks off their engagement. Disgraced and shunned by his colleagues, Tenma loses all hope of a successful career—that is, until the mysterious killing of Heinemann gives him another chance.\n\nNine years later, Tenma is the head of the surgical department and close to becoming the director himself. Although all seems well for him at first, he soon becomes entangled in a chain of gruesome murders that have taken place throughout Germany. The culprit is a monster—the same one that Tenma saved on that fateful day nine years ago.\n\n[Written by MAL Rewrite]",
+            "status": "finished",
+            "id": 1,
+            "volumes": 18,
+            "titleJapanese": "MONSTER",
+            "startDate": "1994-12-05T00:00:00Z",
+            "chapters": 162,
+            "score": 9.15,
+            "title": "Monster",
+            "demographics": [
+                {
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D",
+                    "demographic": "Seinen"
+                }
+            ],
+            "endDate": "2001-12-20T00:00:00Z",
+            "genres": [
+                {
+                    "id": "4C13067F-96FF-4F14-A1C0-B33215F24E0B",
+                    "genre": "Award Winning"
+                },
+                {
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD",
+                    "genre": "Drama"
+                },
+                {
+                    "id": "97C8609D-856C-419E-A4ED-E13A5C292663",
+                    "genre": "Mystery"
+                }
+            ]
+        },
+        {
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/157897l.jpg\"",
+            "titleEnglish": "Berserk",
+            "background": "Berserk won the Award for Excellence at the sixth installment of Tezuka Osamu Cultural Prize in 2002. The series has over 50 million copies in print worldwide and has been published in English by Dark Horse since November 4, 2003. It is also published in Italy, Germany, Spain, France, Brazil, South Korea, Hong Kong, Taiwan, Thailand, Poland, México and Turkey. In May 2021, the author Kentaro Miura suddenly died at the age of 54. Chapter 364 of Berserk was published posthumously on September 10, 2021. Miura would often share details about the series' story with his childhood friend and fellow mangaka Kouji Mori. Berserk resumed on June 24, 2022, with Studio Gaga handling the art and Kouji Mori's supervision.",
+            "themes": [
+                {
+                    "id": "82728A80-0DBE-4B64-A295-A25555A4A4A5",
+                    "theme": "Gore"
+                },
+                {
+                    "id": "AD119CBB-2CCE-42FE-BD89-32D42C46462F",
+                    "theme": "Military"
+                },
+                {
+                    "id": "AD7A66B1-D066-4BC0-8AEE-7B97904F003A",
+                    "theme": "Mythology"
+                },
+                {
+                    "id": "4394C99F-615B-494A-929E-356A342A95B8",
+                    "theme": "Psychological"
+                }
+            ],
+            "status": "currently_publishing",
+            "sypnosis": "Guts, a former mercenary now known as the \"Black Swordsman,\" is out for revenge. After a tumultuous childhood, he finally finds someone he respects and believes he can trust, only to have everything fall apart when this person takes away everything important to Guts for the purpose of fulfilling his own desires. Now marked for death, Guts becomes condemned to a fate in which he is relentlessly pursued by demonic beings.\n\nSetting out on a dreadful quest riddled with misfortune, Guts, armed with a massive sword and monstrous strength, will let nothing stop him, not even death itself, until he is finally able to take the head of the one who stripped him—and his loved one—of their humanity.\n\n[Written by MAL Rewrite]\n\nIncluded one-shot:\nVolume 14: Berserk: The Prototype",
+            "url": "\"https://myanimelist.net/manga/2/Berserk\"",
+            "authors": [
+                {
+                    "id": "6F0B6948-08C4-4761-8BE1-192E68AB0A2F",
+                    "lastName": "Miura",
+                    "firstName": "Kentarou",
+                    "role": "Story & Art"
+                },
+                {
+                    "id": "0304C4E9-2D89-463A-8FDD-EEAB5B9D57B3",
+                    "lastName": "Studio Gaga",
+                    "firstName": "",
+                    "role": "Art"
+                }
+            ],
+            "id": 2,
+            "volumes": null,
+            "titleJapanese": "ベルセルク",
+            "startDate": "1989-08-25T00:00:00Z",
+            "chapters": null,
+            "score": 9.47,
+            "title": "Berserk",
+            "demographics": [
+                {
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D",
+                    "demographic": "Seinen"
+                }
+            ],
+            "endDate": null,
+            "genres": [
+                {
+                    "id": "72C8E862-334F-4F00-B8EC-E1E4125BB7CD",
+                    "genre": "Action"
+                },
+                {
+                    "id": "BE70E289-D414-46A9-8F15-928EAFBC5A32",
+                    "genre": "Adventure"
+                },
+                {
+                    "id": "4C13067F-96FF-4F14-A1C0-B33215F24E0B",
+                    "genre": "Award Winning"
+                },
+                {
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD",
+                    "genre": "Drama"
+                },
+                {
+                    "id": "B3E8D4B2-7EE4-49CD-8DB0-9897619B3F62",
+                    "genre": "Fantasy"
+                },
+                {
+                    "id": "3B6A9037-3F61-4483-AD8A-E43365C5C953",
+                    "genre": "Horror"
+                },
+                {
+                    "id": "AE80120B-6659-4C0E-AEB2-227EC25EC4AF",
+                    "genre": "Supernatural"
+                }
+            ]
+        },
+        {
+            "background": "20th Century Boys won the Kodansha Manga Award in the general category in 2001, an Excellence Prize at the Japan Media Arts Festival in 2002, and the Shogakukan Manga Award in the general category in 2003. The series' combined storyline won the Grand Prize at the 37th Japan Cartoonist Awards on May 9, 2008. VIZ Media published the series in English under the VIZ Signature imprint from February 17, 2009 to September 18, 2012. VIZ Media licensed the series in 2005; however, at Urasawa's request, it was rescheduled for release after Monster finished its English publication due to a change in art style over time. The series has also been published in Brazilian Portuguese by Panini Comics/Planet Manga since September 2012. The series was adapted into a trilogy of live-action films which released in Japan between August 30, 2008 and August 29, 2009.",
+            "genres": [
+                {
+                    "genre": "Award Winning",
+                    "id": "4C13067F-96FF-4F14-A1C0-B33215F24E0B"
+                },
+                {
+                    "genre": "Drama",
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD"
+                },
+                {
+                    "genre": "Mystery",
+                    "id": "97C8609D-856C-419E-A4ED-E13A5C292663"
+                },
+                {
+                    "genre": "Sci-Fi",
+                    "id": "2DEDC015-82DA-4EF4-B983-F0F58C8F689E"
+                }
+            ],
+            "demographics": [
+                {
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D",
+                    "demographic": "Seinen"
+                }
+            ],
+            "startDate": "1999-09-27T00:00:00Z",
+            "status": "finished",
+            "title": "20th Century Boys",
+            "endDate": "2006-04-24T00:00:00Z",
+            "id": 3,
+            "themes": [
+                {
+                    "theme": "Historical",
+                    "id": "3CF0EDA7-5856-40F7-A0CF-EC676B4A842C"
+                },
+                {
+                    "theme": "Psychological",
+                    "id": "4394C99F-615B-494A-929E-356A342A95B8"
+                }
+            ],
+            "chapters": 249,
+            "authors": [
+                {
+                    "id": "54BE174C-2FE9-42C8-A842-85D291A6AEDD",
+                    "role": "Story & Art",
+                    "firstName": "Naoki",
+                    "lastName": "Urasawa"
+                }
+            ],
+            "sypnosis": "As the 20th century approaches its end, people all over the world are anxious that the world is changing. And probably not for the better.\n\nKenji Endo is a normal convenience store manager who's just trying to get by. But when he learns that one of his old friends going by the name \"Donkey\" has suddenly committed suicide, and that a new cult led by a figure known as \"Friend\" is becoming more notorious, Kenji starts to feel that something isn't right. With a few key clues left behind by his deceased friend, Kenji realizes that this cult is much more than he ever thought it would be—not only is this mysterious organization directly targeting him and his childhood friends, but the whole world also faces a grave danger that only the friends have the key to stop.\n\nKenji's simple life of barely making ends meet is flipped upside down when he reunites with his childhood friends, and together they must figure out the truth of how their past is connected to the cult, as the turn of the century could mean the possible end of the world.\n\n[Written by MAL Rewrite]",
+            "titleJapanese": "20世紀少年",
+            "titleEnglish": "20th Century Boys",
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/5/260006l.jpg\"",
+            "volumes": 22,
+            "url": "\"https://myanimelist.net/manga/3/20th_Century_Boys\"",
+            "score": 8.95
+        },
+        {
+            "background": "Three drama CDs were released in 2002. In all three, Alpha is voiced by Hekiru Shiina and Kokone by Akiko Nakagawa. Both of whom voiced the same characters in the two OVA series. A novel based on Yokohama Kaidashi Kikou called Yokohama Kaidashi Kikou Novel: Seeing, Walking, Being Glad, written by Teriha Katsuki, was published by Kodansha on 23 October 2008. Set long after the conclusion of the manga series, it tells the story of a boy robot named Omega and his search for the legendary Cafe Alpha. (Source: Wikipedia) In 2007, the series won the Seiun Award for Best Manga. Yokohama Kaidashi Kikou has been published in English by Seven Seas Entertainment as omnibus volumes since August 9, 2022.",
+            "genres": [
+                {
+                    "genre": "Award Winning",
+                    "id": "4C13067F-96FF-4F14-A1C0-B33215F24E0B"
+                },
+                {
+                    "genre": "Drama",
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD"
+                },
+                {
+                    "genre": "Sci-Fi",
+                    "id": "2DEDC015-82DA-4EF4-B983-F0F58C8F689E"
+                },
+                {
+                    "genre": "Slice of Life",
+                    "id": "536445E3-CEF5-49F7-B22B-6CD9807F0744"
+                }
+            ],
+            "demographics": [
+                {
+                    "demographic": "Seinen",
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D"
+                }
+            ],
+            "startDate": "1994-04-25T00:00:00Z",
+            "status": "finished",
+            "title": "Yokohama Kaidashi Kikou",
+            "id": 4,
+            "endDate": "2006-02-25T00:00:00Z",
+            "themes": [
+                {
+                    "theme": "Iyashikei",
+                    "id": "263559F4-574F-4BA8-8840-2AEB445CD6BD"
+                }
+            ],
+            "chapters": 142,
+            "authors": [
+                {
+                    "firstName": "Hitoshi",
+                    "id": "EC4982FD-4793-4A1A-B956-D2E57895BB57",
+                    "role": "Story & Art",
+                    "lastName": "Ashinano"
+                }
+            ],
+            "sypnosis": "In a post-apocalyptic world where an environmental disaster led to the eruption of Mt. Fuji and the inundation of Yokohama, the age of humans is in its twilight. Alpha Hatsuseno is an android and the namesake of a small cafe outside Yokohama. As her owner is away on a trip indefinitely, she has been left responsible for running the cafe. Although she rarely gets any customers, Alpha remains outgoing and cheerful.\n\nWhile Alpha awaits her owner's homecoming, she explores the vicinity with her scooter and camera. Throughout her journeys, she meets new people and other androids, making memories along the way.\n\nYokohama Kaidashi Kikou is a beautiful, laid-back story centered around Alpha's daily activities, emphasizing the passing of time in everyday life.\n\n[Written by MAL Rewrite]",
+            "titleJapanese": "ヨコハマ買い出し紀行",
+            "volumes": 14,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/171813l.jpg\"",
+            "titleEnglish": "Yokohama Kaidashi Kikou",
+            "url": "\"https://myanimelist.net/manga/4/Yokohama_Kaidashi_Kikou\"",
+            "score": 8.68
+        },
+        {
+            "background": "xxxHOLiC was previously serialized in Young Magazine, but moved to in June 2010. The series was released in English by the now defunct Del Rey from April 27, 2004 to February 21, 2012. Kodansha Comics USA has republished the series in an omnibus edition from March 18, 2014 to September 8, 2015 the final two volumes were 2-in-1, while the previous were all 3-in-1. It was also published in Spanish by Norma Editorial from July 2004 to October 2011.",
+            "genres": [
+                {
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2",
+                    "genre": "Comedy"
+                },
+                {
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD",
+                    "genre": "Drama"
+                },
+                {
+                    "id": "97C8609D-856C-419E-A4ED-E13A5C292663",
+                    "genre": "Mystery"
+                },
+                {
+                    "id": "AE80120B-6659-4C0E-AEB2-227EC25EC4AF",
+                    "genre": "Supernatural"
+                }
+            ],
+            "demographics": [
+                {
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D",
+                    "demographic": "Seinen"
+                }
+            ],
+            "startDate": "2003-02-24T00:00:00Z",
+            "status": "finished",
+            "title": "xxxHOLiC",
+            "endDate": "2011-02-09T00:00:00Z",
+            "id": 10,
+            "themes": [],
+            "chapters": 213,
+            "authors": [
+                {
+                    "id": "425F1E1E-5163-48D6-8F39-C56BDE69ED99",
+                    "role": "Story & Art",
+                    "lastName": "CLAMP",
+                    "firstName": ""
+                }
+            ],
+            "titleJapanese": "xxxHOLiC",
+            "sypnosis": "Living alone after his parents passed away, Kimihiro Watanuki is a high school student who can see otherworldly creatures that are attracted to him. His days are plagued by these nuisances, and he wishes to rid himself of this inconvenience. One fateful day, as Kimihiro is being chased by a horde of spirits, his feet bring him into a mysterious store to seek shelter. Here he meets Yuuko Ichihara, the mistress of this supposed store, who claims to be able to grant wishes. Yuuko offers to grant Kimihiro's, as long as he pays an appropriate price.\n\nThus begins Kimihiro's time working in her store to earn the payment necessary for his wish. In Yuuko's employ, he must become further involved with spirits and the supernatural before he can leave that world behind. How will he fare in the inexplicable encounters that await him?\n\n[Written by MAL Rewrite]",
+            "titleEnglish": "xxxHOLiC",
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/3/217533l.jpg\"",
+            "volumes": 19,
+            "url": "\"https://myanimelist.net/manga/10/xxxHOLiC\"",
+            "score": 8.38
+        },
+        {
+            "background": null,
+            "genres": [
+                {
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2",
+                    "genre": "Comedy"
+                },
+                {
+                    "id": "9A13ADF1-52E5-4112-AE95-6F0DDEF4BC0D",
+                    "genre": "Ecchi"
+                },
+                {
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076",
+                    "genre": "Romance"
+                }
+            ],
+            "demographics": [
+                {
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D",
+                    "demographic": "Seinen"
+                }
+            ],
+            "startDate": "2002-09-09T00:00:00Z",
+            "status": "finished",
+            "title": "π",
+            "id": 60,
+            "endDate": "2005-02-21T00:00:00Z",
+            "themes": [
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "chapters": 101,
+            "authors": [
+                {
+                    "id": "36A24888-3E0B-4E7F-871C-42E0C1CD8663",
+                    "firstName": "Usamaru",
+                    "lastName": "Furuya",
+                    "role": "Story & Art"
+                }
+            ],
+            "sypnosis": "Pi is a constant that defines a circle. It is never-ending, and to Sawaki Yumeto, it is a majestic number that has a direct relationship to his other favorite thing, boobs. One day, he realizes that there is a mystic relationship between pi and the perfect breasts. He conducted research and did calculations to determine what the perfect breasts are but he needed more raw data. Yumeto used to be unpopular and ugly, but to further his quest, he shed blood, sweat and tears to change his appearance and style to that of a handsome young man.\n\nWhen Tamura Jun, a classmate that has been absent for the majority of the school year, returns, Yumeto realizes that she might have the perfect boobs that he has been searching for. But getting to them is going to be harder than he could possibly imagine.\n\n(Source: MU)",
+            "titleJapanese": "π（パイ）",
+            "titleEnglish": null,
+            "volumes": 9,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/267899l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/60/%CF%80\"",
+            "score": 0
+        },
+        {
+            "background": "2001 Ya Monogatari was published in English as 2001 Nights by VIZ Media, first in comic book format, for a total of 10 issues, from July 1990 to May 1991, and later in tankoubon format, in 1996.",
+            "genres": [
+                {
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD",
+                    "genre": "Drama"
+                },
+                {
+                    "id": "2DEDC015-82DA-4EF4-B983-F0F58C8F689E",
+                    "genre": "Sci-Fi"
+                }
+            ],
+            "demographics": [
+                {
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D",
+                    "demographic": "Seinen"
+                }
+            ],
+            "startDate": "1984-05-05T00:00:00Z",
+            "status": "finished",
+            "title": "2001-ya Monogatari",
+            "endDate": "1986-05-06T00:00:00Z",
+            "id": 67,
+            "themes": [
+                {
+                    "theme": "Space",
+                    "id": "16E7AE46-B906-4AF9-BDEB-C434F5247F2D"
+                }
+            ],
+            "chapters": 20,
+            "authors": [
+                {
+                    "role": "Story & Art",
+                    "id": "6D5F9175-D1FB-4BA6-8447-F10901FDE63B",
+                    "lastName": "Hoshino",
+                    "firstName": "Yukinobu"
+                }
+            ],
+            "sypnosis": "Regardless of time and place, space has always been a primary subject of mankind's awe and fascination. Steadfast in discovering the truth behind their own existence, humans have continued to venture out far into the unknown, ready to confront any hurdle that comes along the way. Although the path ahead is one full of uncertainties, as long as humanity remains persistent in their endeavors, they may ultimately learn to understand each other and come closer to unraveling the intriguing mysteries of the universe.\n\n[Written by MAL Rewrite]",
+            "titleJapanese": "2001夜物語",
+            "titleEnglish": "2001 Nights",
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/267904l.jpg\"",
+            "volumes": 3,
+            "url": "\"https://myanimelist.net/manga/67/2001-ya_Monogatari\"",
+            "score": 7.85
+        },
+        {
+            "background": "Übel Blatt was serialized in Young Gangan magazine until the 22nd, 2009 issue, after which it took a short hiatus and restarted in Big Gangan magazine in 2011. The series has been published in English by Yen Press since October 28, 2014; in Spanish by Norma Editorial since May 14, 2014; in German by KAZÉ Manga since October 8, 2014; and in Italian by Edizioni BD under the J-POP imprint since September 30, 2008.",
+            "genres": [
+                {
+                    "genre": "Action",
+                    "id": "72C8E862-334F-4F00-B8EC-E1E4125BB7CD"
+                },
+                {
+                    "genre": "Adventure",
+                    "id": "BE70E289-D414-46A9-8F15-928EAFBC5A32"
+                },
+                {
+                    "genre": "Ecchi",
+                    "id": "9A13ADF1-52E5-4112-AE95-6F0DDEF4BC0D"
+                },
+                {
+                    "genre": "Fantasy",
+                    "id": "B3E8D4B2-7EE4-49CD-8DB0-9897619B3F62"
+                }
+            ],
+            "demographics": [
+                {
+                    "demographic": "Seinen",
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D"
+                }
+            ],
+            "startDate": "2004-12-03T00:00:00Z",
+            "status": "finished",
+            "title": "Übel Blatt",
+            "endDate": "2019-03-25T00:00:00Z",
+            "id": 70,
+            "themes": [],
+            "chapters": 167,
+            "authors": [
+                {
+                    "role": "Story & Art",
+                    "lastName": "Shiono",
+                    "firstName": "Etorouji",
+                    "id": "5ABD5D27-5E7E-4F8F-ADA5-AC1FCB5512A0"
+                }
+            ],
+            "sypnosis": "When Wischtech threatened to invade the fiefs of Szaalanden, the Emperor dispatched fourteen youths. Of these, the Seven Heroes halted the invasion to herald a time of prosperity while the four Lances of Betrayal were supposedly defeated.\n\nTwo decades later, the Lances of Betrayal have reappeared and formed a bandit militia near the frontier fief Gormbark. A man with the black sword and a scar over his left eye slays an entire troop of that militia. He is identified as a boy, Kóinzell, and becomes as much an object of fear as of hope even as his own past, motivations, and purpose are a mystery to those he meets in his travel.\n\n(Source: MU)",
+            "titleJapanese": "Übel Blatt ～ユーベルブラット～",
+            "titleEnglish": "Ubel Blatt",
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/2/55347l.jpg\"",
+            "volumes": 23,
+            "url": "\"https://myanimelist.net/manga/70/%C3%9Cbel_Blatt\"",
+            "score": 7.65
+        },
+        {
+            "background": "Abenobashi Mahou☆Shoutengai is based on and original TV anime series of the same title. The series was published in English as Abenobashi: Magical Shopping Arcade by TokyoPop from October 10 to November 9, 2004.",
+            "genres": [
+                {
+                    "id": "BE70E289-D414-46A9-8F15-928EAFBC5A32",
+                    "genre": "Adventure"
+                },
+                {
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2",
+                    "genre": "Comedy"
+                },
+                {
+                    "id": "9A13ADF1-52E5-4112-AE95-6F0DDEF4BC0D",
+                    "genre": "Ecchi"
+                },
+                {
+                    "id": "B3E8D4B2-7EE4-49CD-8DB0-9897619B3F62",
+                    "genre": "Fantasy"
+                }
+            ],
+            "demographics": [
+                {
+                    "demographic": "Seinen",
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D"
+                }
+            ],
+            "startDate": "2001-07-26T00:00:00Z",
+            "status": "finished",
+            "title": "Abenobashi Mahou☆Shoutengai",
+            "id": 72,
+            "endDate": "2002-06-26T00:00:00Z",
+            "themes": [
+                {
+                    "theme": "Isekai",
+                    "id": "320F4724-4E8C-4BF0-BC17-1B2306C563DB"
+                }
+            ],
+            "chapters": 12,
+            "authors": [
+                {
+                    "role": "Story",
+                    "lastName": "Akahori",
+                    "firstName": "Satoru",
+                    "id": "D214785C-C668-472A-8F9C-7337776DFA65"
+                },
+                {
+                    "id": "5C8FADA2-E697-4987-9B7E-1D02E31AD85D",
+                    "role": "Story & Art",
+                    "lastName": "Deguchi",
+                    "firstName": "Ryuusei"
+                }
+            ],
+            "sypnosis": "Sasshi's world is in disarray. His best gal pal, Arumi, is about to move away, and his Osaka neighborhood is being demolished in the name of urban renewal.\n\nHowever, this little neighborhood has some surprises under its concrete—it's actually a portal to parallel universes. And when this section of the city is leveled, the portal is cracked wide open. Sasshi and Arumi soon find themselves being hurtled from one strange world to the next! Making matters even more surreal, is the fact that these worlds seem to spoof and mock popular movies, video games, manga and anime!\n\n(Source: TokyoPop)",
+            "titleJapanese": "アベノ橋 魔法☆商店街",
+            "titleEnglish": "Magical Shopping Arcade Abenobashi",
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/267907l.jpg\"",
+            "volumes": 2,
+            "url": "\"https://myanimelist.net/manga/72/Abenobashi_Mahou%E2%98%86Shoutengai\"",
+            "score": 6.56
+        },
+        {
+            "background": "Tenjou Tenge was first published in English as Tenjho Tenge by DC Comics under the CMX imprint. The CMX release came under heavy criticism by fans for editing and censoring the sexual content. 18 volumes were released from March 1, 2005 to September 8, 2009 before CMX shut down. VIZ Media republished the series uncut as Tenjo Tenge: Full Contact Edition in 2-in-1 omnibuses under the VIZ Signature imprint from June 21, 2011 to February 5, 2013. It was also published in Italian by Panini Comics from September 2001 to August 25, 2011.",
+            "genres": [
+                {
+                    "id": "72C8E862-334F-4F00-B8EC-E1E4125BB7CD",
+                    "genre": "Action"
+                },
+                {
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD",
+                    "genre": "Drama"
+                },
+                {
+                    "id": "9A13ADF1-52E5-4112-AE95-6F0DDEF4BC0D",
+                    "genre": "Ecchi"
+                },
+                {
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076",
+                    "genre": "Romance"
+                },
+                {
+                    "id": "AE80120B-6659-4C0E-AEB2-227EC25EC4AF",
+                    "genre": "Supernatural"
+                }
+            ],
+            "demographics": [
+                {
+                    "id": "CE425E7E-C7CD-42DB-ADE3-1AB9AD16386D",
+                    "demographic": "Seinen"
+                }
+            ],
+            "startDate": "1997-10-18T00:00:00Z",
+            "status": "finished",
+            "title": "Tenjou Tenge",
+            "id": 73,
+            "endDate": "2010-08-19T00:00:00Z",
+            "themes": [
+                {
+                    "id": "ADC7CBC8-36B9-4E52-924A-4272B7B2CB2C",
+                    "theme": "Martial Arts"
+                },
+                {
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D",
+                    "theme": "School"
+                }
+            ],
+            "chapters": 136,
+            "authors": [
+                {
+                    "lastName": "Oh! Great",
+                    "id": "7AE9042D-F461-41F6-90F4-E2973F1AB55B",
+                    "role": "Art",
+                    "firstName": ""
+                }
+            ],
+            "sypnosis": "In one unusual Tokyo high school, education takes a backseat to brawling as warring clubs wreak havoc in the hallways and chaos in the classrooms, all vying to be the baddest team around! Although they often contribute their fair share, only a handful of students serve to stem the tide of violence in this untamed outpost. These are the few, the proud, the powerful: the members of the Juken Club!\n\n(Source: CMX)",
+            "titleJapanese": "天上天下",
+            "titleEnglish": "Tenjho Tenge",
+            "volumes": 22,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/3/267909l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/73/Tenjou_Tenge\"",
+            "score": 7.26
+        }
+    ],
+    "metadata": {
+        "page": 1,
+        "total": 7680,
+        "per": 10
+    }
+}

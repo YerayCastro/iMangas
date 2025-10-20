@@ -1,0 +1,589 @@
+{
+    "metadata": {
+        "page": 1,
+        "per": 10,
+        "total": 10771
+    },
+    "items": [
+        {
+            "endDate": "2012-03-14T00:00:00Z",
+            "volumes": 38,
+            "chapters": 355,
+            "score": 7.93,
+            "titleEnglish": "Negima! Magister Negi Magi",
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/259286l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/15/Mahou_Sensei_Negima\"",
+            "title": "Mahou Sensei Negima!",
+            "authors": [
+                {
+                    "firstName": "Ken",
+                    "role": "Story & Art",
+                    "lastName": "Akamatsu",
+                    "id": "7E307152-2634-46AE-9F73-8EEF01733A77"
+                }
+            ],
+            "status": "finished",
+            "demographics": [
+                {
+                    "demographic": "Shounen",
+                    "id": "5E05BBF1-A72E-4231-9487-71CFE508F9F9"
+                }
+            ],
+            "genres": [
+                {
+                    "genre": "Action",
+                    "id": "72C8E862-334F-4F00-B8EC-E1E4125BB7CD"
+                },
+                {
+                    "genre": "Adventure",
+                    "id": "BE70E289-D414-46A9-8F15-928EAFBC5A32"
+                },
+                {
+                    "genre": "Comedy",
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2"
+                },
+                {
+                    "genre": "Ecchi",
+                    "id": "9A13ADF1-52E5-4112-AE95-6F0DDEF4BC0D"
+                },
+                {
+                    "genre": "Fantasy",
+                    "id": "B3E8D4B2-7EE4-49CD-8DB0-9897619B3F62"
+                },
+                {
+                    "genre": "Romance",
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076"
+                },
+                {
+                    "genre": "Supernatural",
+                    "id": "AE80120B-6659-4C0E-AEB2-227EC25EC4AF"
+                }
+            ],
+            "background": "Mahou Sensei Negima! was published in English as Negima! by Del Rey from April 27, 2004 up until volume 27, released on July 27, 2010. Kodansha Comics USA picked up the license and published volumes 28-38 from October 2, 2012 to April 23, 2013, as well as republishing the previous volumes in nine omnibus volumes from June 14, 2011 to February 11, 2014.",
+            "themes": [
+                {
+                    "theme": "Harem",
+                    "id": "C91B67F0-2B27-43F8-B399-13A974E14825"
+                },
+                {
+                    "theme": "Martial Arts",
+                    "id": "ADC7CBC8-36B9-4E52-924A-4272B7B2CB2C"
+                },
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "titleJapanese": "魔法先生ネギま!",
+            "id": 15,
+            "startDate": "2003-02-26T00:00:00Z",
+            "sypnosis": "Negi Springfield, a 10-year-old wizard who recently graduated from Merdiana Magic Academy in Wales, hopes to achieve two things—to find his missing father, who was once known as the Thousand Master, and to become a Magister Magi, someone who helps the everyday world through magic. To reach his latter goal, he is assigned one last task: to teach English at a middle school in Japan.\n\nMuch to his surprise and dismay, he not only discovers that his homeroom class consists of 31 girls, but also ends up revealing his true identity as a magician to Asuna Kagurazaka, one of his new students. Negi must now negotiate with the girl and face his most difficult challenge yet—to keep his identity a secret as he tackles magical threats both from within and outside of Mahora Academy, all the while keeping a watchful eye out for his lost father.\n\n[Written by MAL Rewrite]"
+        },
+        {
+            "endDate": "2005-05-10T00:00:00Z",
+            "volumes": 21,
+            "chapters": 108,
+            "score": 8.16,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/267780l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/17/Kareshi_Kanojo_no_Jijou\"",
+            "authors": [
+                {
+                    "role": "Story & Art",
+                    "lastName": "Tsuda",
+                    "firstName": "Masami",
+                    "id": "E64A61D4-C20E-4D43-9EFE-F0552F864D60"
+                }
+            ],
+            "title": "Kareshi Kanojo no Jijou",
+            "titleEnglish": "Kare Kano: His and Her Circumstances",
+            "status": "finished",
+            "genres": [
+                {
+                    "genre": "Comedy",
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2"
+                },
+                {
+                    "genre": "Drama",
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD"
+                },
+                {
+                    "genre": "Romance",
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076"
+                }
+            ],
+            "demographics": [
+                {
+                    "id": "C217B404-7691-4090-9775-9E63375EBF5B",
+                    "demographic": "Shoujo"
+                }
+            ],
+            "background": "Kareshi Kanojo no Jijou was published in English as Kare Kano: His and Her Circumstances by TokyoPop from January 21, 2003 to January 9, 2007.",
+            "themes": [
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "titleJapanese": "彼氏彼女の事情",
+            "id": 17,
+            "startDate": "1995-12-22T00:00:00Z",
+            "sypnosis": "Yukino Miyazawa is the perfect model student. Pretty, kind, good at sports, always at the top of her class. But she's not all that she seems. It's all an act of deception; she is really the self-confessed 'queen of vanity,' and her only goal in life is winning the praise and admiration of everyone around her.\n\nWhen she enters high school, she finally meets her match: Souichirou Arima, a handsome, athletic, popular, and very intelligent young boy. Ever since he stole the top seat in the class from her, Yukino has hated him, and has been plotting on how to take back her former place as the object of all other students' admiration.\n\nWhat she wasn't expecting, however, was that Souichirou, the very boy she hated, would confess his love for her. Or that he would find out about her deception—and use it to blackmail her!\n\nTogether, they discover that they have more in common than they knew, and they slowly begin to bring out each other's inner selves.\n\n(Source: MU)\n\nIncluded one-shots:\nVolume 1: Tora to Chameleon: Yakusoku wa Isshukan (The Tiger and the Chameleon: A Promise for One Week)\nVolume 4: Ashita Mata Mori de Aou ne (Meet Me Again Tomorrow in the Forest)\nVolume 8: Abareru Ousama (The Raging King)"
+        },
+        {
+            "endDate": "1998-10-03T00:00:00Z",
+            "volumes": 10,
+            "chapters": 54,
+            "score": 8.3,
+            "titleEnglish": "Kodocha: Sana's Stage",
+            "url": "\"https://myanimelist.net/manga/18/Kodomo_no_Omocha\"",
+            "authors": [
+                {
+                    "role": "Story & Art",
+                    "firstName": "Miho",
+                    "lastName": "Obana",
+                    "id": "92E39A13-77A5-4DAF-88D1-6878BCAC68A4"
+                }
+            ],
+            "title": "Kodomo no Omocha",
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/267715l.jpg\"",
+            "status": "finished",
+            "demographics": [
+                {
+                    "id": "C217B404-7691-4090-9775-9E63375EBF5B",
+                    "demographic": "Shoujo"
+                }
+            ],
+            "genres": [
+                {
+                    "genre": "Award Winning",
+                    "id": "4C13067F-96FF-4F14-A1C0-B33215F24E0B"
+                },
+                {
+                    "genre": "Comedy",
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2"
+                },
+                {
+                    "genre": "Drama",
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD"
+                },
+                {
+                    "genre": "Romance",
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076"
+                },
+                {
+                    "genre": "Slice of Life",
+                    "id": "536445E3-CEF5-49F7-B22B-6CD9807F0744"
+                }
+            ],
+            "background": "Kodomo no Omocha was published in English as Kodocha: Sana's Stage by Tokyopop from June 11, 2002 to November 11, 2003.",
+            "themes": [
+                {
+                    "id": "2F76BD28-F021-4B12-9FC2-7F10BF7A5F17",
+                    "theme": "Love Polygon"
+                },
+                {
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D",
+                    "theme": "School"
+                },
+                {
+                    "id": "7F64CF82-6EE6-4F14-9DE2-FD6322B9798E",
+                    "theme": "Showbiz"
+                }
+            ],
+            "titleJapanese": "こどものおもちゃ",
+            "id": 18,
+            "startDate": "1994-07-02T00:00:00Z",
+            "sypnosis": "Sana Kurata, a child actress, faces many problems in her classroom, including a major one - her bullying classmate, Akito Hayama. Sana's outgoing and friendly nature leads her to work towards correcting all of the problems around her. Her 'meddling' irritates Hayama but at the same time captivates him, just as Hayama's gloomy nature irritates Sana and compels her to change him. As these two opposites attract each other, they face many hardships which bring them closer to a mutual understanding.\n\n(Source: ANN)"
+        },
+        {
+            "endDate": "1996-02-21T00:00:00Z",
+            "volumes": 38,
+            "titleEnglish": "Ranma 1/2",
+            "chapters": 407,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/156534l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/23/Ranma_%C2%BD\"",
+            "score": 7.99,
+            "title": "Ranma ½",
+            "authors": [
+                {
+                    "lastName": "Takahashi",
+                    "firstName": "Rumiko",
+                    "role": "Story & Art",
+                    "id": "F5661B3B-17D6-43A9-A282-CE2AB74157DD"
+                }
+            ],
+            "status": "finished",
+            "demographics": [
+                {
+                    "demographic": "Shounen",
+                    "id": "5E05BBF1-A72E-4231-9487-71CFE508F9F9"
+                }
+            ],
+            "genres": [
+                {
+                    "genre": "Action",
+                    "id": "72C8E862-334F-4F00-B8EC-E1E4125BB7CD"
+                },
+                {
+                    "genre": "Comedy",
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2"
+                },
+                {
+                    "genre": "Ecchi",
+                    "id": "9A13ADF1-52E5-4112-AE95-6F0DDEF4BC0D"
+                },
+                {
+                    "genre": "Romance",
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076"
+                }
+            ],
+            "background": "Ranma ½ was published in English by VIZ Media from May 1993 to November 16, 2006. It was VIZ's longest running manga at the release of its final volume. It was republished in 2-in-1 omnibuses in the original right-to-left format by VIZ Media under the Shonen Sunday imprint from March 11, 2014 to March 14, 2017. The series was also partially published in Spanish in a special kanzenban edition (based on Japanese shinsouban) by EDT/Glénat España from December 2011 to June 2013, but the publisher went defunct. In June 2015, the license was picked up by Planeta Cómic.",
+            "themes": [
+                {
+                    "theme": "Harem",
+                    "id": "C91B67F0-2B27-43F8-B399-13A974E14825"
+                },
+                {
+                    "theme": "Martial Arts",
+                    "id": "ADC7CBC8-36B9-4E52-924A-4272B7B2CB2C"
+                },
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "titleJapanese": "らんま½",
+            "id": 23,
+            "startDate": "1987-08-05T00:00:00Z",
+            "sypnosis": "Soun Tendou runs the Tendou Martial Arts School accompanied by his three daughters: Akane, Nabiki, and Kasumi. One day, the sisters' lives are turned upside down when their father announces that he has promised one of them to be married to a fellow martial artist's son in hopes of carrying on the family legacy. In addition to their mixed reactions, when the fiancé arrives, the last thing the Tendou family expects is Ranma Saotome and his father, Genma.\n\nRanma has been training in China with his father until an unfortunate accident changed them both. Now, when water touches them, Ranma turns into a girl and Genma into a giant panda. Ranma ½ follows Ranma as he attempts to get along with his newly betrothed, the youngest of the Tendou sisters, Akane. As the two begin to attend the same school, they deal with fellow friends and rivals, all of whom have something to say about their engagement.\n\n[Written by MAL Rewrite]"
+        },
+        {
+            "endDate": "2003-03-22T00:00:00Z",
+            "volumes": 5,
+            "titleEnglish": "Paradise Kiss",
+            "score": 8.3,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/262323l.jpg\"",
+            "chapters": 48,
+            "url": "\"https://myanimelist.net/manga/29/Paradise_Kiss\"",
+            "title": "Paradise Kiss",
+            "authors": [
+                {
+                    "firstName": "Ai",
+                    "lastName": "Yazawa",
+                    "role": "Story & Art",
+                    "id": "5B168257-6A33-4784-93E9-774D29FFCBD7"
+                }
+            ],
+            "status": "finished",
+            "genres": [
+                {
+                    "genre": "Drama",
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD"
+                },
+                {
+                    "genre": "Romance",
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076"
+                }
+            ],
+            "demographics": [
+                {
+                    "id": "69722EC1-C23D-4FFC-8A6D-E7BFE86240EB",
+                    "demographic": "Josei"
+                }
+            ],
+            "background": "Paradise Kiss was published in English by Tokyopop from May 21, 2002 to March 9, 2004. Due to Tokyopop dissolving in 2011, Vertical Inc. acquired the publishing rights and republished the entire series in three volumes from September 25, 2012 to March 5, 2013. The manga received a live-action film adaptation produced by Fox International, which was released in Japan on June 4, 2011. A mobile game based on the series was published by Hot Pod on June 6, 2011.",
+            "themes": [
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                },
+                {
+                    "theme": "Visual Arts",
+                    "id": "4BEECBB2-B664-4EC0-89B4-C1E5156FAC8D"
+                }
+            ],
+            "titleJapanese": "パラダイス・キス",
+            "id": 29,
+            "startDate": "1999-03-23T00:00:00Z",
+            "sypnosis": "After two eccentrically dressed individuals ambush her, high school student Yukari Hayasaka promptly passes out due to shock. She soon awakens to find herself surrounded by even more strangely dressed people in the basement studio of Paradise Kiss—a fashion design club composed of four students from Yazawa School for the Arts. Although it seems like Yukari has been kidnapped, the older students explain that they only approached her to see if she would model their collection for an upcoming fashion show.\n\nBeing a senior with a busy schedule, Yukari furiously rejects the group's offer. But when she drops her student passbook in her haste to leave, the ringleader of the group, George Koizumi, picks it up and uses it as a means to coerce Yukari into considering their request. After hearing about the other members' unbridled ambition, Yukari is inspired to reevaluate her own circumstances and eventually agrees to help them out.\n\nNow as Paradise Kiss' model, Yukari must learn to balance her new responsibilities with her hectic personal life. However, the more time she spends with George and the rest of the team, the harder it becomes for her to avoid getting swept up in the glitz and glamor of the fashion world.\n\n[Written by MAL Rewrite]"
+        },
+        {
+            "endDate": "2010-09-24T00:00:00Z",
+            "volumes": 18,
+            "chapters": 87,
+            "score": 8.5,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/3/267782l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/30/Ouran_Koukou_Host_Club\"",
+            "authors": [
+                {
+                    "id": "B296B13E-DEA2-410D-B65B-E72258E0B8D3",
+                    "lastName": "Hatori",
+                    "role": "Story & Art",
+                    "firstName": "Bisco"
+                }
+            ],
+            "title": "Ouran Koukou Host Club",
+            "titleEnglish": "Ouran High School Host Club",
+            "status": "finished",
+            "demographics": [
+                {
+                    "demographic": "Shoujo",
+                    "id": "C217B404-7691-4090-9775-9E63375EBF5B"
+                }
+            ],
+            "genres": [
+                {
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2",
+                    "genre": "Comedy"
+                },
+                {
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD",
+                    "genre": "Drama"
+                },
+                {
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076",
+                    "genre": "Romance"
+                }
+            ],
+            "background": "Ouran Koukou Host Club was published in English as Ouran High School Host Club by VIZ Media under the Shojo Beat imprint from July 5, 2005 to June 5, 2012. An 18-volume boxed-set including an exclusive notepad featuring character's art was released on November 6, 2012. It was also was published in Polish by Japonica Polonica Fantastica from October 2009 to September 2013.",
+            "themes": [
+                {
+                    "theme": "Crossdressing",
+                    "id": "FE0F859B-27B9-4323-B44E-7721C596B3E0"
+                },
+                {
+                    "theme": "Reverse Harem",
+                    "id": "50B579AE-CA41-4822-AFCB-939B9D6EF701"
+                },
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "titleJapanese": "桜蘭高校ホスト部",
+            "id": 30,
+            "startDate": "2002-07-24T00:00:00Z",
+            "sypnosis": "At Ouran High School, an academy where only the children of the rich and powerful attend, there exists a club consisting of the most elite of the student body: the legendary Host Club. Within the club's room, six beautiful, bored boys spend their time entertaining equally beautiful and bored girls.\n\nHaruhi Fujioka, a poor scholarship student, has no interest in the Host Club—until she breaks a valuable vase in their clubroom. After being mistaken for a boy, Haruhi is forced by Kyouya Ootori to work for the Host Club to repay her debt. Tamaki Suou, the princely leader of the club, eagerly takes her under his wing to teach her the ways of the host.\n\nThings, however, are never quite so simple with the Host Club around. Even the most mundane events can turn into huge spectacles with the likes of prankster twins Hikaru and Kaoru Hitachiin, stoic Takashi Morinozuka, and sweet Mitsukuni \"Hunny\" Haninozuka. The crazy adventures of the Host Club are just beginning, and Haruhi must learn how to survive in the glitzy world of the hosts.\n\n[Written by MAL Rewrite]\n\nNote: The final volume contains a special bonus chapter where the group travels to Spain."
+        },
+        {
+            "endDate": "2007-08-13T00:00:00Z",
+            "volumes": 17,
+            "titleEnglish": "Love★Com",
+            "score": 8.33,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/1/209659l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/31/Lovely%E2%98%85Complex\"",
+            "authors": [
+                {
+                    "firstName": "Aya",
+                    "id": "AA0BC570-3E12-44F9-B28E-10F279E08EBA",
+                    "lastName": "Nakahara",
+                    "role": "Story & Art"
+                }
+            ],
+            "title": "Lovely★Complex",
+            "chapters": 68,
+            "status": "finished",
+            "demographics": [
+                {
+                    "demographic": "Shoujo",
+                    "id": "C217B404-7691-4090-9775-9E63375EBF5B"
+                }
+            ],
+            "genres": [
+                {
+                    "genre": "Award Winning",
+                    "id": "4C13067F-96FF-4F14-A1C0-B33215F24E0B"
+                },
+                {
+                    "genre": "Comedy",
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2"
+                },
+                {
+                    "genre": "Drama",
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD"
+                },
+                {
+                    "genre": "Romance",
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076"
+                }
+            ],
+            "background": "Lovely★Complex won the 49th Shogakukan Manga Award for shoujo in 2004. The manga was published in English as Love★Com by VIZ Media under the Shojo Beat imprint from July 3, 2007 to March 2, 2010 and was adapted to two drama CDs, a live-action movie and PlayStation 2 game in 2006, and a TV anime series in 2007.",
+            "themes": [
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "titleJapanese": "ラブ★コン",
+            "id": 31,
+            "startDate": "2001-08-13T00:00:00Z",
+            "sypnosis": "When the taller than average 172 cm Risa Koizumi learns that her occasional nemesis, the shorter than average 156 cm Atsushi Ootani, is romantically interested in her friend, she decides to team up with him. After all, she also has feelings for his friend. Unluckily, however, their respective crushes fall for each other instead. Determined to find new love after their recent misfortunes, the pair decide to cheer each other on while maintaining their usual dynamic of constant bickering. \n\nAlthough they continually deny it, Risa and Ootani are more similar than they like to admit: they both have unusual heights, failing grades, identical tastes in food, and a tendency to act extremely childish. Together, they inspire laughter among their peers as a so-called comedic duo. Could the love that these two are looking for be closer than they think?\n\n[Written by MAL Rewrite]\n\n\nIncluded one-shots:\nVolume 12: Hoshi ni Nattemo Aishiteru\nVolume 16: Bokura no Ibasho"
+        },
+        {
+            "endDate": "2000-06-03T00:00:00Z",
+            "volumes": 7,
+            "chapters": 33,
+            "score": 7.79,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/2/267790l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/36/Kamikaze_Kaitou_Jeanne\"",
+            "titleEnglish": "Phantom Thief Jeanne",
+            "title": "Kamikaze Kaitou Jeanne",
+            "authors": [
+                {
+                    "role": "Story & Art",
+                    "lastName": "Tanemura",
+                    "firstName": "Arina",
+                    "id": "DC4661A0-C3B1-4975-8A60-5F3D7059140C"
+                }
+            ],
+            "status": "finished",
+            "genres": [
+                {
+                    "genre": "Action",
+                    "id": "72C8E862-334F-4F00-B8EC-E1E4125BB7CD"
+                },
+                {
+                    "genre": "Drama",
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD"
+                },
+                {
+                    "genre": "Romance",
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076"
+                },
+                {
+                    "genre": "Supernatural",
+                    "id": "AE80120B-6659-4C0E-AEB2-227EC25EC4AF"
+                }
+            ],
+            "demographics": [
+                {
+                    "demographic": "Shoujo",
+                    "id": "C217B404-7691-4090-9775-9E63375EBF5B"
+                }
+            ],
+            "background": "Kamikaze Kaitou Jeanne was published in English by CMX Manga from November 1, 2005 to January 24, 2007. After the publisher went defunct, VIZ Media picked up the license and republished the series from March 4, 2014 to November 4, 2014, following the 2013 5-volume reprint in Japan.",
+            "themes": [
+                {
+                    "theme": "Mahou Shoujo",
+                    "id": "24415292-92B5-4B3F-A18F-CB24454FC7B4"
+                },
+                {
+                    "theme": "Reincarnation",
+                    "id": "D5BD91E5-EC30-4C0D-8F39-0316DD73A22C"
+                },
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "titleJapanese": "神風怪盗ジャンヌ",
+            "id": 36,
+            "startDate": "1997-12-29T00:00:00Z",
+            "sypnosis": "It's nearly the end of the century, and one girl has been breaking the news: Kaitou Jeanne, a phantom thief supposedly sent by God, has been stealing paintings all around the city. Her real identity is Maron Kusakabe, a 16-year-old rhythmic gymnastics enthusiast and student at Momokuri Academy— something unknown to all, even her best friend Miyako Toudaiji, who is in charge of the police chase for Jeanne.\n\nHidden inside the paintings Maron steals are demons sent by the demon lord, who plans to weaken God's power by having his minions possess human hearts. Assisted by the minor angel Finn Fish, it is up to Maron as the reincarnation of Jeanne d'Arc to assume her alter ego, hunt down the cursed paintings, and seal the vile demons away. However, the tough job of balancing this duty with her lonesome high school life only proves more challenging when a mysterious new phantom thief makes his appearance—Kaitou Sinbad.\n\n[Written by MAL Rewrite]"
+        },
+        {
+            "endDate": "2008-06-03T00:00:00Z",
+            "volumes": 11,
+            "titleEnglish": "The Gentleman's Alliance Cross",
+            "chapters": 59,
+            "score": 7.85,
+            "url": "\"https://myanimelist.net/manga/37/Shinshi_Doumei_Cross\"",
+            "authors": [
+                {
+                    "role": "Story & Art",
+                    "lastName": "Tanemura",
+                    "firstName": "Arina",
+                    "id": "DC4661A0-C3B1-4975-8A60-5F3D7059140C"
+                }
+            ],
+            "title": "Shinshi Doumei Cross",
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/3/257940l.jpg\"",
+            "status": "finished",
+            "genres": [
+                {
+                    "genre": "Comedy",
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2"
+                },
+                {
+                    "genre": "Drama",
+                    "id": "4312867C-1359-494A-AC46-BADFD2E1D4CD"
+                },
+                {
+                    "genre": "Romance",
+                    "id": "D8E1E0A9-DDC2-4520-BED7-745DD8DAD076"
+                }
+            ],
+            "demographics": [
+                {
+                    "demographic": "Shoujo",
+                    "id": "C217B404-7691-4090-9775-9E63375EBF5B"
+                }
+            ],
+            "background": "Shinshi Doumei Cross was published in English as The Gentlemen's Alliance Cross by VIZ Media under the Shojo Beat imprint from March 6, 2007 to April 6, 2010.",
+            "themes": [
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "titleJapanese": "紳士同盟†",
+            "id": 37,
+            "startDate": "2004-08-03T00:00:00Z",
+            "sypnosis": "Imperial Academy is an elite private school whose student body is divided into the ranks of Gold, Silver, and Bronze. Depending on your family's wealth and your individual merit, you can be classified as a Silver or Bronze student. However, there is only one Gold student, and this year that person is Shizumasa Touguu—nicknamed \"the Emperor\" because he is the Student Council President.\n\nWhen she was very young, Haine Otomiya fell in love with Shizumasa, after reading the children's picture book that he authored. She had met him twice before attending Imperial Academy, but as a Bronze student, her rank is far below his, so she has been unable to approach him at school. \n\nHaine jumps at an opportunity to get close to Shizumasa, and she unexpectedly becomes his bodyguard as well as a member of the Student Council. It seems like a dream come true for her, but soon she will learn that everyone in the Student Council is hiding secrets, and her own shameful history cannot be forgotten either.\n\n[Written by MAL Rewrite]\n\n\nIncluded one-shots"
+        },
+        {
+            "endDate": "2006-04-25T00:00:00Z",
+            "volumes": 10,
+            "chapters": 83,
+            "score": 7.26,
+            "mainPicture": "\"https://cdn.myanimelist.net/images/manga/2/149583l.jpg\"",
+            "url": "\"https://myanimelist.net/manga/41/Busou_Renkin\"",
+            "authors": [
+                {
+                    "role": "Story & Art",
+                    "lastName": "Watsuki",
+                    "firstName": "Nobuhiro",
+                    "id": "A9FBCFAA-B219-42C9-819A-5F7CB4835086"
+                }
+            ],
+            "title": "Busou Renkin",
+            "titleEnglish": "Buso Renkin",
+            "status": "finished",
+            "genres": [
+                {
+                    "genre": "Action",
+                    "id": "72C8E862-334F-4F00-B8EC-E1E4125BB7CD"
+                },
+                {
+                    "genre": "Comedy",
+                    "id": "F974BCB6-B002-44A6-A224-90D1E50595A2"
+                },
+                {
+                    "genre": "Fantasy",
+                    "id": "B3E8D4B2-7EE4-49CD-8DB0-9897619B3F62"
+                },
+                {
+                    "genre": "Supernatural",
+                    "id": "AE80120B-6659-4C0E-AEB2-227EC25EC4AF"
+                }
+            ],
+            "demographics": [
+                {
+                    "demographic": "Shounen",
+                    "id": "5E05BBF1-A72E-4231-9487-71CFE508F9F9"
+                }
+            ],
+            "background": "This manga was published in English by VIZ Media under Shonen Jump Advanced imprint from August 1, 2006 to February 5, 2008.",
+            "themes": [
+                {
+                    "theme": "School",
+                    "id": "2ABA639D-480C-44FC-AE2C-FAA71C42DE7D"
+                }
+            ],
+            "titleJapanese": "武装錬金",
+            "id": 41,
+            "startDate": "2003-06-23T00:00:00Z",
+            "sypnosis": "Busou Renkin is the story of the teenager Kazuki Mutou, who dies trying to save a girl who was being attacked by an eerie monster. The next morning, however, Kazuki is left wondering whether it was all a dream. Lo and behold, the girl, the monster, and his death are all real! The girl, Tokiko Tsumura, was actually trying to slay the homunculus (a beast that can take the form of humans, but whose main source of food is people), but Kazuki got in her way. To revive Kazuki, Tokiko replaces his heart with a \"kakugane,\" an alchemic device that allows him to summon a lance with which to fight the monsters. It turns out that Tokiko is a member of Renkin Kenshi (Alchemist Soldiers)—an organization sworn to protect the world from the diabolical creatures. Soon, Kazuki joins Tokiko in her quest to terminate the sinister being that creates and controls the homunculus.\n\n(Source: VIZ Media)\n\nIncluded one-shot:\nVolume 10: Embalming: Dead Body and Bride"
+        }
+    ]
+}
