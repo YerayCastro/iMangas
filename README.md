@@ -14,7 +14,7 @@
     <img src="Assets/MangaFavorites.png"  width="300"/>
     <img src="Assets/MangaGenre.png"  width="300"/>
     <img src="Assets/MangaSearch.png"  width="300"/>
-    <img src="Assets/MangaSearchresult.png"  width="300"/>
+    <img src="Assets/MangaSearchResult.png"  width="300"/>
 </p>
 
 ---
